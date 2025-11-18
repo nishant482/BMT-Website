@@ -1,4 +1,3 @@
-
 'use client';
 
 import { useState, useEffect } from 'react';
@@ -25,45 +24,26 @@ export default function VideoHeroSection() {
         >
           <source src="./BMT-profile-1.mp4" type="video/mp4" />
         </video>
-        <div className="absolute inset-0 bg-black/50"></div>
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-900/60 to-blue-800/40"></div>
-      </div>
+     <div className="absolute inset-0 bg-black/10"></div>
+<div className="absolute inset-0 bg-gradient-to-r from-blue-900/20 to-blue-800/10"></div>
+ </div>
 
       {/* Content Overlay */}
       <div className="relative z-10 text-center text-white px-4 max-w-6xl mx-auto">
         <div className={`transform transition-all duration-1000 ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6">
             <span className="block text-white">Welcome to</span>
-            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-blue-300">
-              BMT – Electrinno Topology Industries
+            <span className="block text-white bg-clip-text bg-gradient-to-r from-orange-400 to-blue-300">
+              BMT 
             </span>
           </h1>
           
           <p className="text-xl md:text-2xl text-gray-200 mb-12 leading-relaxed max-w-4xl mx-auto">
             Supplying quality electronics to OEMs worldwide. Specialized in Mobile Chargers, 
-            Car Chargers, Power Banks, USB Cables, and cutting-edge IoT products.
+            Car Chargers, Power Banks, USB Cables,Extension,Speaker,Soundbar and cutting-edge IoT products.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <Link 
-              href="/products"
-              className="group bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white px-12 py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-2xl text-lg whitespace-nowrap"
-            >
-              <span className="flex items-center">
-                Explore Products
-                <i className="ri-arrow-right-line ml-2 transition-transform group-hover:translate-x-1"></i>
-              </span>
-            </Link>
-            <Link 
-              href="/contact"
-              className="group border-2 border-white text-white hover:bg-white hover:text-blue-900 px-12 py-4 rounded-lg font-semibold transition-all duration-300 text-lg whitespace-nowrap"
-            >
-              <span className="flex items-center">
-                Get Quote
-                <i className="ri-calculator-line ml-2"></i>
-              </span>
-            </Link>
-          </div>
+        
         </div>
 
         {/* Floating Stats */}
@@ -75,17 +55,17 @@ export default function VideoHeroSection() {
           
           <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
             <div className="text-3xl font-bold text-blue-300 mb-2">14+</div>
-            <div className="text-sm text-gray-200">Years of experience with proud</div>
+            <div className="text-sm text-gray-200">Years of experience </div>
           </div>
           
           <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
             <div className="text-3xl font-bold text-green-400 mb-2">1200+</div>
-            <div className="text-sm text-gray-200">Colleagues & counting more daily</div>
+            <div className="text-sm text-gray-200">Menpower & counting more daily</div>
           </div>
           
           <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-            <div className="text-3xl font-bold text-yellow-400 mb-2">24/7</div>
-            <div className="text-sm text-gray-200">Quality Support</div>
+            <div className="text-3xl font-bold text-yellow-400 mb-2">3 Million +</div>
+            <div className="text-sm text-gray-200">Product Capacity per Month</div>
           </div>
         </div>
       </div>

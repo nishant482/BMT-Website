@@ -27,9 +27,9 @@ export default function Footer() {
           
           {/* Company Info */}
           <div>
-            <h3 className="text-2xl font-bold mb-4">BMT – Electrinno Topology</h3>
+            <h3 className="text-2xl font-bold mb-4">BMT </h3>
             <p className="text-gray-300 mb-6 text-sm leading-relaxed">
-              BMT - Electrinno Topology Industries specializes in manufacturing Mobile Chargers, Car Chargers, Power Banks, USB Cables, and IoT products for leading OEMs and distributors worldwide.
+              BMT specializes in manufacturing Mobile Chargers, Car Chargers, Power Banks, USB Cables, and IoT products for leading OEMs and distributors worldwide.
             </p>
 
             {/* Contact Info */}
@@ -49,18 +49,25 @@ export default function Footer() {
             </div>
 
             {/* Social Links */}
-            <div className="flex space-x-4">
-              {['linkedin', 'twitter', 'facebook', 'instagram'].map((platform) => (
-                <a
-                  key={platform}
-                  href="#"
-                  className="w-10 h-10 bg-gray-800 hover:bg-orange-600 rounded-lg flex items-center justify-center transition-colors"
-                  aria-label={platform}
-                >
-                  <i className={`ri-${platform}-fill`}></i>
-                </a>
-              ))}
-            </div>
+        <div className="flex space-x-4">
+  {[
+    { name: "linkedin", url: "https://www.linkedin.com/company/bmt-india-technologies/" },
+    { name: "youtube", url: "https://www.youtube.com/watch?v=aq-fuoYVcAc" },
+    { name: "instagram", url: "https://www.instagram.com/bmt_india_technologies/" },
+  ].map((platform) => (
+    <a
+      key={platform.name}
+      href={platform.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="w-10 h-10 bg-gray-800 hover:bg-orange-600 rounded-lg flex items-center justify-center transition-colors"
+      aria-label={platform.name}
+    >
+      <i className={`ri-${platform.name}-fill`}></i>
+    </a>
+  ))}
+</div>
+
           </div>
 
           {/* Products */}
@@ -122,7 +129,7 @@ export default function Footer() {
         <div className="container mx-auto px-4 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between">
             <div className="text-gray-400 text-sm mb-4 md:mb-0">
-              © 2025 BMT – Electrinno Topology Industries. All rights reserved.
+              © 2025 BMT . All rights reserved.
             </div>
             <div className="flex items-center space-x-6 text-sm">
               <Link href="/privacy-policy" className="text-gray-400 hover:text-white transition-colors">

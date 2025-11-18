@@ -17,8 +17,8 @@ export default function ContactHero() {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center text-white">
           <div className="mb-6">
-            <span className="bg-blue-600/20 text-blue-200 px-6 py-3 rounded-full text-sm font-medium border border-blue-400/30">
-              📞 Get In Touch
+            <span className="bg-indigo-900 text-white px-6 py-3 rounded-full text-sm font-medium ">
+              Get In Touch
             </span>
           </div>
           
@@ -30,15 +30,15 @@ export default function ContactHero() {
           
           <div className="grid md:grid-cols-3 gap-8 mt-12">
             <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20">
-              <div className="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center mx-auto mb-4">
-                <i className="ri-phone-line text-white text-xl"></i>
+              <div className="w-12 h-12 bg-indigo-900 rounded-lg flex items-center justify-center mx-auto mb-4">
+                <i className="ri-phone-line  text-white text-xl"></i>
               </div>
               <h3 className="text-lg font-semibold mb-2">Call Us</h3>
               <p className="text-gray-300">+91 90733 00008</p>
             </div>
             
             <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20">
-              <div className="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center mx-auto mb-4">
+              <div className="w-12 h-12 bg-indigo-900 rounded-lg flex items-center justify-center mx-auto mb-4">
                 <i className="ri-mail-line text-white text-xl"></i>
               </div>
               <h3 className="text-lg font-semibold mb-2">Email Us</h3>
@@ -46,7 +46,7 @@ export default function ContactHero() {
             </div>
             
             <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20">
-              <div className="w-12 h-12 bg-indigo-600 rounded-lg flex items-center justify-center mx-auto mb-4">
+              <div className="w-12 h-12 bg-indigo-900 rounded-lg flex items-center justify-center mx-auto mb-4">
                 <i className="ri-map-pin-line text-white text-xl"></i>
               </div>
               <h3 className="text-lg font-semibold mb-2">Visit Us</h3>

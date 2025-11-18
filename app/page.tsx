@@ -7,6 +7,12 @@ import InfrastructureSection from '../components/InfrastructureSection';
 import ProductsSection from '../components/ProductsSection';
 import ContactCTASection from '../components/ContactCTASection';
 import Footer from '../components/Footer';
+import CustomersSection from '@/components/CustomersSection';
+import CatalogSection from '@/components/CatalogSection';
+import IndustrySection from '@/components/IndustrySection';
+import ImageSlider from '@/components/ImageSlider';
+import InfrastructurePage from '@/components/InfrastructurePage';
+import MeetOurFounders from './about/MeetOurFounders';
 
 
 export default function Home() {
@@ -14,9 +20,18 @@ export default function Home() {
     <div className="min-h-screen">
       <Header />
       <VideoHeroSection />
-      <AboutSection />
+      <CustomersSection />
+           <ProductsSection />
+     
       <InfrastructureSection />
-      <ProductsSection />
+<MeetOurFounders />
+      <IndustrySection />
+      
+      <ImageSlider />
+      {/* <CatalogSection /> */}
+  
+        <AboutSection />
+        <InfrastructurePage />
       <ContactCTASection />
       <Footer />
 

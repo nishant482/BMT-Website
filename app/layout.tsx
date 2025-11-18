@@ -27,7 +27,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "BMT - Electrinno Topology Industries",
+    default: "BMT ",
     template: "%s | BMT"
   },
   description: "Professional IT services including web development, mobile apps, software development, and digital marketing. Transform your business with our expert technology solutions.",

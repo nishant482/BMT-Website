@@ -3,8 +3,10 @@ import Footer from '../../components/Footer';
 import AboutHero from './AboutHero';
 import AboutStory from './AboutStory';
 import AboutMission from './AboutMission';
+import MeetOurFounders from './MeetOurFounders';
 
-import AboutCertifications from './AboutCertifications';
+
+
 
 
 export async function generateStaticParams() {
@@ -19,9 +21,10 @@ export default function AboutPage() {
       <Header />
       <AboutHero />
       <AboutStory />
+      <MeetOurFounders />
       <AboutMission />
-  
-      <AboutCertifications />
+
+      
       <Footer />
  
     </div>

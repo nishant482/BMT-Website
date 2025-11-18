@@ -16,14 +16,14 @@ export default function CataloguesHero() {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center text-white">
           <div className="mb-6">
-            <span className="bg-teal-500/20 text-teal-400 px-6 py-3 rounded-full text-sm font-medium border border-teal-400/30">
-              📚 Download Resources
+            <span className="bg-indigo-900 text-white px-6 py-3 rounded-full text-sm font-medium border border-teal-400/30">
+               Download Resources
             </span>
           </div>
           
           <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-8">
             Product Catalogues &
-            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-orange-400">
+            <span className="block text-indigo-600 bg-clip-text bg-gradient-to-r from-teal-400 to-indigo-900">
               Technical Documentation
             </span>
           </h1>
@@ -34,7 +34,7 @@ export default function CataloguesHero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <button className="bg-gradient-to-r from-teal-500 to-teal-600 hover:from-teal-600 hover:to-teal-700 text-white px-10 py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 text-lg whitespace-nowrap">
+            <button className="bg-gradient-to-r from-indigo-900 to-indigo-900 hover:from-teal-600 hover:to-indigo-700 text-white px-10 py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 text-lg whitespace-nowrap">
               Browse Catalogues
             </button>
             <button className="border-2 border-white text-white hover:bg-white hover:text-gray-900 px-10 py-4 rounded-lg font-semibold transition-all duration-300 text-lg whitespace-nowrap">

@@ -56,14 +56,15 @@ const ContactForm: React.FC = () => {
         <div style={{ maxWidth: '672px', margin: '0 auto', textAlign: 'center' }}>
           <div style={{ marginBottom: '3rem' }}>
             <span style={{
-              backgroundColor: 'rgba(37, 99, 235, 0.2)',
+              backgroundColor: '#312E81',
               padding: '0.75rem 1.5rem',
               borderRadius: '9999px',
               fontSize: '0.875rem',
               fontWeight: '500',
-              border: '1px solid rgba(96, 165, 250, 0.3)',
+              color: 'white'
+           
             }}>
-              📩 Send a Message
+              Send a Message
             </span>
           </div>
           <h2 style={{
@@ -76,7 +77,7 @@ const ContactForm: React.FC = () => {
             <span style={{
               background: 'linear-gradient(to right, #60a5fa, #a78bfa)',
               backgroundClip: 'text',
-              color: 'transparent',
+              color: '#312E81',
             }}> Our Team</span>
           </h2>
           <p style={{
@@ -105,7 +106,7 @@ const ContactForm: React.FC = () => {
               <input type="text" name="phone" value={formData.phone} onChange={handleChange} placeholder="Mobile Number" required style={inputStyle} />
               <input type="text" name="subject" value={formData.subject} onChange={handleChange} placeholder="Subject" required style={inputStyle} />
               <textarea name="message" value={formData.message} onChange={handleChange} placeholder="Your Message" rows={6} required style={textareaStyle}></textarea>
-              <button type="submit" style={buttonStyle}>Send Message</button>
+              <button type="submit" style={buttonStyle} className='bg-indigo-900'>Send Message</button>
 
               {response && (
                 <div style={{
@@ -150,7 +151,7 @@ const textareaStyle: React.CSSProperties = {
 
 const buttonStyle: React.CSSProperties = {
   padding: '0.75rem 2rem',
-  background: 'linear-gradient(to right, #2563eb, #9333ea)',
+  background: 'bg-indigo-900',
   color: '#ffffff',
   fontWeight: '600',
   borderRadius: '0.5rem',

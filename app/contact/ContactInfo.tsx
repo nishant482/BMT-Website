@@ -6,13 +6,13 @@ export default function ContactInfo() {
       <div className="container mx-auto px-6">
         <div className="max-w-2xl mx-auto text-center">
           <div className="mb-12">
-            <span className="bg-blue-600/20 text-blue-200 px-6 py-3 rounded-full text-sm font-medium border border-blue-400/30">
-              🌐 Connect with Us
+            <span className="bg-indigo-900 text-white px-6 py-3 rounded-full text-sm font-medium border border-blue-400/30">
+              Connect with Us
             </span>
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
             More Ways to
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400"> Reach Us</span>
+            <span className="text-transparent bg-clip-text bg-indigo-900"> Reach Us</span>
           </h2>
           <p className="text-xl text-gray-300 mb-12 max-w-3xl mx-auto leading-relaxed">
             We&apos;re here to assist you through multiple channels. Choose the one that works best for you.
@@ -20,7 +20,7 @@ export default function ContactInfo() {
           <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 shadow-lg hover:shadow-xl transition-shadow duration-300">
             <div className="space-y-8">
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center">
+                <div className="w-12 h-12 bg-indigo-900 rounded-lg flex items-center justify-center">
                   <i className="ri-time-line text-white text-xl"></i>
                 </div>
                 <div className="text-left">
@@ -29,7 +29,7 @@ export default function ContactInfo() {
                 </div>
               </div>
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center">
+                <div className="w-12 h-12 bg-indigo-900 rounded-lg flex items-center justify-center">
                   <i className="ri-twitter-line text-white text-xl"></i>
                 </div>
                 <div className="text-left">
@@ -40,7 +40,7 @@ export default function ContactInfo() {
                 </div>
               </div>
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 bg-indigo-600 rounded-lg flex items-center justify-center">
+                <div className="w-12 h-12 bg-indigo-900 rounded-lg flex items-center justify-center">
                   <i className="ri-linkedin-line text-white text-xl"></i>
                 </div>
                 <div className="text-left">
@@ -51,7 +51,7 @@ export default function ContactInfo() {
                 </div>
               </div>
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center">
+                <div className="w-12 h-12 bg-indigo-900 rounded-lg flex items-center justify-center">
                   <i className="ri-phone-line text-white text-xl"></i>
                 </div>
                 <div className="text-left">

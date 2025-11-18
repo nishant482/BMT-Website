@@ -40,7 +40,7 @@ export default function ProductsFeatures() {
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
             Why Choose
-            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-teal-600">
+            <span className="block text-indigo-900">
               Our Electronics?
             </span>
           </h2>
@@ -54,11 +54,11 @@ export default function ProductsFeatures() {
           {features.map((feature, index) => (
             <div key={index} className="group">
               <div className="bg-gray-50 rounded-2xl p-8 hover:bg-gradient-to-br hover:from-orange-50 hover:to-teal-50 transition-all duration-300 hover:shadow-lg h-full">
-                <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-teal-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                <div className="w-16 h-16 bg-indigo-900 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                   <i className={`${feature.icon} text-white text-2xl`}></i>
                 </div>
                 
-                <h3 className="text-xl font-bold text-gray-900 mb-4 group-hover:text-orange-600 transition-colors">
+                <h3 className="text-xl font-bold text-gray-900 mb-4 group-hover:text-indigo-900 transition-colors">
                   {feature.title}
                 </h3>
                 

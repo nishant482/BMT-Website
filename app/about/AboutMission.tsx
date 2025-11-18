@@ -6,25 +6,25 @@ export default function AboutMission() {
       icon: 'ri-lightbulb-line',
       title: 'Innovation',
       description: 'Continuously advancing technology to create cutting-edge electronic products that meet evolving market demands.',
-      color: 'from-yellow-500 to-orange-500'
+      color: 'from-indigo-800 to-indigo-900'
     },
     {
       icon: 'ri-shield-check-line',
       title: 'Quality',
       description: 'Maintaining the highest standards in manufacturing with rigorous quality control and international certifications.',
-      color: 'from-blue-800 to-blue-900'
+     color: 'from-indigo-800 to-indigo-900'
     },
     {
       icon: 'ri-customer-service-line',
       title: 'Partnership',
       description: 'Building long-term relationships with OEMs through reliable service, timely delivery, and customer satisfaction.',
-      color: 'from-green-600 to-green-700'
+   color: 'from-indigo-800 to-indigo-900'
     },
     {
       icon: 'ri-global-line',
       title: 'Global Reach',
       description: 'Expanding our presence worldwide while maintaining local expertise and understanding of regional markets.',
-      color: 'from-purple-600 to-purple-700'
+    color: 'from-indigo-800 to-indigo-900'
     }
   ];
 
@@ -33,13 +33,13 @@ export default function AboutMission() {
       title: 'Our Mission',
       description: 'To be the preferred OEM partner for quality electronic products, delivering innovative solutions that power the connected world through excellence in manufacturing.',
       icon: 'ri-eye-line',
-      color: 'bg-gradient-to-r from-orange-500 to-orange-600'
+      color: 'bg-gradient-to-r from-indigo-800 to-indigo-900'
     },
     {
       title: 'Our Vision',
       description: 'To become the global leader in electronics manufacturing, setting industry standards for quality, innovation, and sustainability while creating value for all stakeholders.',
       icon: 'ri-eye-line',
-      color: 'bg-gradient-to-r from-blue-800 to-blue-900'
+      color: 'bg-gradient-to-r from-indigo-800 to-indigo-900'
     }
   ];
 
@@ -48,13 +48,13 @@ export default function AboutMission() {
       <div className="container mx-auto px-4">
         {/* Values Section */}
         <div className="text-center mb-16">
-          <div className="inline-block bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium mb-6">
+          <div className="inline-block bg-indigo-900 text-white px-4 py-2 rounded-full text-sm font-medium mb-6">
             Our Core Values
           </div>
           
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
             Values That Drive
-            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-blue-800">
+            <span className="block text-transparent bg-clip-text bg-indigo-900">
               Our Success
             </span>
           </h2>

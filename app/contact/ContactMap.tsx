@@ -6,13 +6,13 @@ export default function ContactMap() {
       <div className="container mx-auto px-6">
         <div className="max-w-5xl mx-auto text-center">
           <div className="mb-12">
-            <span className="bg-blue-600/20  px-6 py-3 rounded-full text-sm font-medium border border-blue-400/30">
+            <span className="bg-indigo-900 text-white  px-6 py-3 rounded-full text-sm font-medium border border-blue-400/30">
                Our Location
             </span>
           </div>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6 leading-tight">
             Visit Us in
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400"> Noida</span>
+            <span className="text-indigo bg-clip-text "> Noida</span>
           </h2>
           <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto leading-relaxed">
             Our office is located at C-123, Sector 63, Noida, India. Drop by to discuss your next project or explore our location below.

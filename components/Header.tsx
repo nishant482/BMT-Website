@@ -16,7 +16,8 @@ export default function Header() {
           <div className="flex items-center">
             <Link href="/" className="text-2xl font-bold text-blue-800 hover:text-blue-900 transition-colors">
         <Image 
-  src="/Bmt-Electrinno-Logo_page-0001-300x136.jpg" 
+        
+  src="/bmtlogo.jpg" 
   alt="BMT Logo" 
   width={130} 
   height={60} 
@@ -55,7 +56,7 @@ export default function Header() {
             </div>
             <Link 
               href="/contact"
-              className="bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl whitespace-nowrap"
+              className="bg-indigo-900 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl whitespace-nowrap"
             >
               Get Quote
             </Link>

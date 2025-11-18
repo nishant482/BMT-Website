@@ -5,7 +5,7 @@ export default function AboutTimeline() {
     {
       year: '2008',
       title: 'Company Founded',
-      description: 'BMT – Electrinno Topology Industries established with a focus on quality electronics manufacturing.',
+      description: 'BMT established with a focus on quality electronics manufacturing.',
       icon: 'ri-rocket-line',
       color: 'bg-blue-800'
     },
@@ -30,6 +30,7 @@ export default function AboutTimeline() {
       icon: 'ri-global-line',
       color: 'bg-orange-600'
     },
+    
     {
       year: '2018',
       title: 'ISO Certification',
@@ -37,6 +38,7 @@ export default function AboutTimeline() {
       icon: 'ri-award-line',
       color: 'bg-yellow-600'
     },
+    
     {
       year: '2020',
       title: 'IoT Products Launch',

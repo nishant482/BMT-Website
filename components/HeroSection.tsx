@@ -52,7 +52,7 @@ export default function HeroSection() {
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-purple-400">14+</div>
-                <div className="text-sm text-gray-300">Years of experience with proud</div>
+                <div className="text-sm text-gray-300">Years of experience</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400">1200+</div>

@@ -42,14 +42,14 @@ export default function ContactCTASection() {
         <div className="max-w-4xl mx-auto text-center text-white">
           <div className={`transform transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
             <div className="mb-6">
-              <span className="bg-orange-500/20 text-orange-400 px-6 py-3 rounded-full text-sm font-medium border border-orange-400/30">
-                🤝 Get In Touch
+              <span className="bg-indigo-900 text-white px-6 py-3 rounded-full text-sm font-medium border border-indigo">
+                 Get In Touch
               </span>
             </div>
             
             <h2 className="text-4xl md:text-6xl font-bold leading-tight mb-8">
               Get In Touch With
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-blue-300">
+              <span className="block text-transparent bg-clip-text bg-indigo-900">
                 Our Expert Agents
               </span>
             </h2>
@@ -111,9 +111,9 @@ export default function ContactCTASection() {
             <div className="flex flex-col sm:flex-row gap-6 justify-center mb-12">
               <Link 
                 href="/contact"
-                className="group bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white px-10 py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-2xl text-lg whitespace-nowrap"
+                className="group bg-indigo-900 text-white px-10 py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-2xl text-lg whitespace-nowrap"
               >
-                <span className="flex items-center">
+                <span className="flex items-center ">
                   Get Free Quote
                   <i className="ri-arrow-right-line ml-2 transition-transform group-hover:translate-x-1"></i>
                 </span>
