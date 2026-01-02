@@ -30,3 +30,6 @@ Thumbs.db
 # Vercel / Netlify
 .vercel
 .netlify
+
+# Public assets (DO NOT PUSH)
+public/
