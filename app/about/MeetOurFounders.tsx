@@ -32,7 +32,7 @@ const MeetOurFounders = () => {
       description: "Expert engineer specializing in battery technology and electric motor systems.",
       fullDetails:
         "With a dynamic career spanning over 19 years, the co-founder and managing director of BMT brings a wealth of industry knowledge and leadership experience to the company. His hands-on approach, operational excellence and strong business acumen have played a pivotal role in driving BMT's consistent growth and operational strength. His vision continues to steer the company towards innovation, efficiency and long-term success. Vipin brings 12 years of expertise in electric power systems. He focuses on efficiency, performance, and cutting-edge engineering solutions.",
-      image: "/owner (2).jpeg",
+      image: "/2 (2).jpg",
       achievement: "19+ Years of Excellence",
     },
   ];
