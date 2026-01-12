@@ -1,35 +1,16 @@
-# Next.js build & export
+# Zip files
+*.zip
+
+# Video files
+*.mp4
+
+# PDF files
+*.pdf
+
+# Build / export folders
 out/
-out.zip
-.next/
 dist/
 
-# Dependencies
-node_modules/
-
-# Logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-# Environment variables
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# OS & Editor junk
+# OS / editor
 .DS_Store
 Thumbs.db
-*.log
-.vscode/
-.idea/
-
-# Vercel / Netlify
-.vercel
-.netlify
-
-# Public assets (DO NOT PUSH)
-public/
